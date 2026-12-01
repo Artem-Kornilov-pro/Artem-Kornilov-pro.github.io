@@ -21,7 +21,7 @@ hero_tagline = (
     "модели, RAG и агенты, которые сами проверяют свои ответы."
 )
 location = "Москва"
-work_format = "удалённо, гибрид или офис"
+work_format = "удалённо или гибрид"
 availability = "от 30 часов в неделю, совмещая с учёбой"
 
 phone = "+7 930 859-87-40"
@@ -118,6 +118,7 @@ experience = [
         "role": "Python-разработчик и преподаватель Python",
         "org": "фриланс и Школа Цифровых Технологий",
         "period": "Март 2024 — сейчас",
+        "url": ("https://cmit.ru/kursk", "cmit.ru/kursk"),
         "note": "Сервисы на FastAPI, Telegram-боты, PostgreSQL, Redis, Docker, "
                 "CI на GitHub Actions. Вёл курсы Python для школьников, включая работу с LLM.",
         "compact": True,
