@@ -173,9 +173,11 @@ def team_line():
 
 def skills_block(level=3, cls="skills", print_mode=False):
     if print_mode:  # в PDF — строками, а не плашками: компактнее
-        return "".join(
-            f'<p class="p-skill"><b>{T(g)}</b>: {T(", ".join(items))}</p>'
-            for g, items in C.skills)
+        lines = []
+        for g, items in C.skills:
+            row = ", ".join(f'<span class="nw">{T(i)}</span>' for i in items)
+            lines.append(f'<p class="p-skill"><b>{T(g)}</b>: {row}</p>')
+        return "".join(lines)
     groups = "".join(
         f'<div class="skill-group">{section_title(g, level, "skill-title")}{chips(items)}</div>'
         for g, items in C.skills)
