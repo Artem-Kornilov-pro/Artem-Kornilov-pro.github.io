@@ -4,6 +4,7 @@
     python3 build.py     пересобрать оба файла
     ./make_pdf.sh        пересобрать и напечатать PDF
 """
+import hashlib
 import html
 import re
 from pathlib import Path
@@ -37,6 +38,12 @@ def A(url, label, cls=""):
 
 def ul(items, cls):
     return f'<ul class="{cls}">' + "".join(f"<li>{T(i)}</li>" for i in items) + "</ul>"
+
+
+def css_href():
+    """Ссылка на стили с версией: после правок браузер не возьмёт старый файл из кэша."""
+    digest = hashlib.md5((ROOT / "assets/styles.css").read_bytes()).hexdigest()[:8]
+    return f"assets/styles.css?v={digest}"
 
 
 def exists(path):
@@ -186,7 +193,7 @@ def build_web():
 <meta name="theme-color" content="#2B44FF">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/Unbounded-700.ttf" as="font" type="font/ttf" crossorigin>
-<link rel="stylesheet" href="assets/styles.css">
+<link rel="stylesheet" href="{css_href()}">
 </head>
 <body class="web">
 <a class="skip" href="#main">К содержанию</a>
@@ -289,7 +296,7 @@ def build_print():
 <meta charset="utf-8">
 <title>{T(C.full_name)} — резюме</title>
 <meta name="author" content="{T(C.full_name)}">
-<link rel="stylesheet" href="assets/styles.css">
+<link rel="stylesheet" href="{css_href()}">
 <style>@page {{ size: A4; margin: 0; }}</style>
 </head>
 <body class="print">
