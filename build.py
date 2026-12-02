@@ -144,29 +144,6 @@ def education_block():
             f'<p>{T(e["degree"])}</p><p class="edu-period">{T(e["period"])}, {A(*e["url"])}</p></div>')
 
 
-def signature_svg(cls="sig-chart"):
-    """Две реальные точки: бейзлайн и итог. Ось 0–100%."""
-    s = C.signature
-    W, H, padx, top, bot = 320, 220, 56, 24, 28
-    y = lambda v: top + (100 - v) / 100 * (H - top - bot)
-    x0, x1 = padx, W - padx
-    y0, y1 = y(s["before"]), y(s["after"])
-    grid = "".join(
-        f'<line x1="{x0 - 24}" x2="{x1 + 24}" y1="{y(v):.1f}" y2="{y(v):.1f}" class="g"/>'
-        f'<text x="{x0 - 30}" y="{y(v) + 4:.1f}" class="gl" text-anchor="end">{v}</text>'
-        for v in (0, 50, 100))
-    return (
-        f'<svg class="{cls}" viewBox="0 0 {W} {H}" role="img" '
-        f'aria-label="Верных контр-тестов: бейзлайн {s["before"]}%, наш агент {s["after"]}%">'
-        f'{grid}'
-        f'<line x1="{x0}" y1="{y0:.1f}" x2="{x1}" y2="{y1:.1f}" class="slope"/>'
-        f'<circle cx="{x0}" cy="{y0:.1f}" r="7" class="dot dot--before"/>'
-        f'<circle cx="{x1}" cy="{y1:.1f}" r="9" class="dot dot--after"/>'
-        f'<text x="{x0}" y="{H - 6}" text-anchor="middle" class="xl">{s["before_label"]}</text>'
-        f'<text x="{x1}" y="{H - 6}" text-anchor="middle" class="xl">{s["after_label"]}</text>'
-        '</svg>')
-
-
 def portrait(cls):
     if not exists(C.photos["portrait"]):
         return f'<div class="{cls} {cls}--empty">{T(C.initials)}</div>'
@@ -177,7 +154,7 @@ def portrait(cls):
 # ── сайт ──────────────────────────────────────────────────────────────────────
 
 def build_web():
-    L, s = C.links, C.signature
+    L = C.links
     contacts = [A(*L["telegram"]), A(*L["email"]), A(*L["github"])]
     if C.phone_public:
         digits = "".join(ch for ch in C.phone if ch.isdigit())
@@ -231,27 +208,16 @@ def build_web():
   </div>
 </header>
 
-<section class="sig" aria-labelledby="sig-h">
-  <div class="sig-grid">
-    <div class="sig-text">
-      <h2 id="sig-h" class="sig-h">Агент, который ищет ошибки в&nbsp;чужих решениях</h2>
-      <p class="sig-nums"><span class="num num--muted">{s["before"]}%</span>
-        <span class="sig-arrow" aria-hidden="true"></span>
-        <span class="num"><mark>{s["after"]}%</mark></span></p>
-      <p class="sig-cap">{T(s["caption"])}. {T(s["source"])}, {T(C.featured["result"])}.</p>
-    </div>
-    {signature_svg()}
-  </div>
-</section>
-
 <div class="page">
   <nav class="side" aria-label="Разделы">
-    <ul class="side-nav">{nav_html}</ul>
-    <dl class="side-facts">
-      <div><dt>Город</dt><dd>{T(C.location)}</dd></div>
-      <div><dt>Формат</dt><dd>{T(C.work_format)}</dd></div>
-      <div><dt>Занятость</dt><dd>{T(C.availability)}</dd></div>
-    </dl>
+    <div class="side-inner">
+      <ul class="side-nav">{nav_html}</ul>
+      <dl class="side-facts">
+        <div><dt>Город</dt><dd>{T(C.location)}</dd></div>
+        <div><dt>Формат</dt><dd>{T(C.work_format)}</dd></div>
+        <div><dt>Занятость</dt><dd>{T(C.availability)}</dd></div>
+      </dl>
+    </div>
   </nav>
 
   <main id="main" class="main">
@@ -268,7 +234,7 @@ def build_web():
 
     <section class="block" id="hackathons" aria-labelledby="h-hack">
       <h2 class="h2" id="h-hack">Хакатоны</h2>
-      <p class="team-line">Выступаю с командой {A(C.team["url"][0], C.team["name"])}, {T(C.team["full"])}.</p>
+      <p class="team-line"><b>{T(C.team["role"])}</b> студенческой команды {A(C.team["url"][0], C.team["name"])} ({T(C.team["full"])}).</p>
       {featured_block()}
       {other_block()}
     </section>
@@ -348,7 +314,7 @@ def build_print():
 </section>
 
 <section class="sheet">
-  <h2 class="h2">Хакатоны <span class="h2-note">с командой {A(C.team["url"][0], C.team["name"])}</span></h2>
+  <h2 class="h2">Хакатоны <span class="h2-note">{T(C.team["role"])} команды {A(C.team["url"][0], C.team["name"])}</span></h2>
   {featured_block(print_mode=True)}
   {other_block(print_mode=True)}
 

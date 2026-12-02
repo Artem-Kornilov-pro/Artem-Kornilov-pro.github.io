@@ -35,27 +35,16 @@
   </div>
 </header>
 
-<section class="sig" aria-labelledby="sig-h">
-  <div class="sig-grid">
-    <div class="sig-text">
-      <h2 id="sig-h" class="sig-h">Агент, который ищет ошибки в&nbsp;чужих решениях</h2>
-      <p class="sig-nums"><span class="num num--muted">54%</span>
-        <span class="sig-arrow" aria-hidden="true"></span>
-        <span class="num"><mark>98%</mark></span></p>
-      <p class="sig-cap">доля верных контр-тестов на офлайн-наборах из CodeContests. Хак-контест ФКН × Авито, ноябрь 2026, 2 место.</p>
-    </div>
-    <svg class="sig-chart" viewBox="0 0 320 220" role="img" aria-label="Верных контр-тестов: бейзлайн 54%, наш агент 98%"><line x1="32" x2="288" y1="192.0" y2="192.0" class="g"/><text x="26" y="196.0" class="gl" text-anchor="end">0</text><line x1="32" x2="288" y1="108.0" y2="108.0" class="g"/><text x="26" y="112.0" class="gl" text-anchor="end">50</text><line x1="32" x2="288" y1="24.0" y2="24.0" class="g"/><text x="26" y="28.0" class="gl" text-anchor="end">100</text><line x1="56" y1="101.3" x2="264" y2="27.4" class="slope"/><circle cx="56" cy="101.3" r="7" class="dot dot--before"/><circle cx="264" cy="27.4" r="9" class="dot dot--after"/><text x="56" y="214" text-anchor="middle" class="xl">бейзлайн</text><text x="264" y="214" text-anchor="middle" class="xl">наш агент</text></svg>
-  </div>
-</section>
-
 <div class="page">
   <nav class="side" aria-label="Разделы">
-    <ul class="side-nav"><li><a href="#opyt">Опыт</a></li><li><a href="#hackathons">Хакатоны</a></li><li><a href="#projects">Проекты</a></li><li><a href="#skills">Навыки</a></li><li><a href="#team">Команда</a></li></ul>
-    <dl class="side-facts">
-      <div><dt>Город</dt><dd>Москва</dd></div>
-      <div><dt>Формат</dt><dd>удалённо или гибрид</dd></div>
-      <div><dt>Занятость</dt><dd>от 30 часов в неделю, совмещая с учёбой</dd></div>
-    </dl>
+    <div class="side-inner">
+      <ul class="side-nav"><li><a href="#opyt">Опыт</a></li><li><a href="#hackathons">Хакатоны</a></li><li><a href="#projects">Проекты</a></li><li><a href="#skills">Навыки</a></li><li><a href="#team">Команда</a></li></ul>
+      <dl class="side-facts">
+        <div><dt>Город</dt><dd>Москва</dd></div>
+        <div><dt>Формат</dt><dd>удалённо или гибрид</dd></div>
+        <div><dt>Занятость</dt><dd>от 30 часов в неделю, совмещая с учёбой</dd></div>
+      </dl>
+    </div>
   </nav>
 
   <main id="main" class="main">
@@ -72,8 +61,8 @@
 
     <section class="block" id="hackathons" aria-labelledby="h-hack">
       <h2 class="h2" id="h-hack">Хакатоны</h2>
-      <p class="team-line">Выступаю с командой <a href="https://github.com/Crows-from-HSE" target="_blank" rel="noopener">Crows from HSE</a>, студенческая команда МИЭМ НИУ ВШЭ.</p>
-      <article class="feat"><header class="feat-head"><h3 class="feat-title">Хак-контест ФКН × Авито</h3><p class="place-tag">2 место</p><p class="feat-meta">Команда Crows from HSE, 27–29 ноября 2026</p></header><p class="feat-role">Продакт-менеджер и основной разработчик агента (88 из 96 коммитов).</p><p class="feat-tagline">LLM-агент по условию алгоритмической задачи и неверному решению находит контр-тест: вход, на котором решение ошибается, падает или не укладывается в лимит времени.</p><ul class="bullets"><li>Модель не угадывает тесты, а пишет инструменты — валидатор, генератор и проверщик; перебор ищет тест, реальный запуск подтверждает. Ложные заявки: с 51 до 0.</li><li>Журнал из 49 экспериментов на 7 офлайн-наборах из CodeContests и 4 моделях; три ступени поиска с ростом бюджета, встроенный судья с оракулами.</li></ul><dl class="metrics"><div><dt>98%</dt><dd>верных тестов при бейзлайне 54%</dd></div><div><dt>50/50</dt><dd>пар засчитано на онлайн-этапе</dd></div><div><dt>25/25</dt><dd>пар в финале, 5 из 5 задач</dd></div><div><dt>116/116</dt><dd>на 24 новых задачах после финала</dd></div></dl><ul class="feat-links"><li><a href="https://github.com/Crows-from-HSE/hackcontest-agent" target="_blank" rel="noopener">Код агента</a></li><li><a href="https://cs.hse.ru/olymp/hackcontest/" target="_blank" rel="noopener">Страница контеста</a></li></ul></article>
+      <p class="team-line"><b>Founder &amp; Team Lead</b> студенческой команды <a href="https://github.com/Crows-from-HSE" target="_blank" rel="noopener">Crows from HSE</a> (МИЭМ НИУ ВШЭ).</p>
+      <article class="feat"><header class="feat-head"><h3 class="feat-title">Хак-контест ФКН × Авито</h3><p class="place-tag">2 место</p><p class="feat-meta">Команда Crows from HSE, 27–29 ноября 2026</p></header><p class="feat-role">Лид команды и основной разработчик агента (88 из 96 коммитов).</p><p class="feat-tagline">LLM-агент по условию алгоритмической задачи и неверному решению находит контр-тест: вход, на котором решение ошибается, падает или не укладывается в лимит времени.</p><ul class="bullets"><li>Модель не угадывает тесты, а пишет инструменты — валидатор, генератор и проверщик; перебор ищет тест, реальный запуск подтверждает. Ложные заявки: с 51 до 0.</li><li>Журнал из 49 экспериментов на 7 офлайн-наборах из CodeContests и 4 моделях; три ступени поиска с ростом бюджета, встроенный судья с оракулами.</li></ul><dl class="metrics"><div><dt>98%</dt><dd>верных тестов при бейзлайне 54%</dd></div><div><dt>50/50</dt><dd>пар засчитано на онлайн-этапе</dd></div><div><dt>25/25</dt><dd>пар в финале, 5 из 5 задач</dd></div><div><dt>116/116</dt><dd>на 24 новых задачах после финала</dd></div></dl><ul class="feat-links"><li><a href="https://github.com/Crows-from-HSE/hackcontest-agent" target="_blank" rel="noopener">Код агента</a></li><li><a href="https://cs.hse.ru/olymp/hackcontest/" target="_blank" rel="noopener">Страница контеста</a></li></ul></article>
       <article class="other"><div class="other-text"><h3 class="other-title">GreenCity <span class="place-tag place-tag--soft">финалисты</span></h3><p class="other-event">Лидеры цифровой трансформации 2026</p><p class="other-desc">Автоматическое проектирование озеленения по DXF-плану города с учётом охранных зон коммуникаций и нормативных отступов. <a href="https://github.com/Crows-from-HSE/GreenCity" target="_blank" rel="noopener">Код проекта</a></p></div><figure class="lct"><img src="assets/lct.jpg" loading="lazy" alt="Артемий Корнилов с напарником на хакатоне «Лидеры цифровой трансформации»"><figcaption>С напарником по команде на «Лидерах цифровой трансформации 2026».</figcaption></figure></article>
     </section>
 

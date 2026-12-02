@@ -49,14 +49,6 @@ summary_points = [
     ("Занятость", availability),
 ]
 
-# Подпись сайта: результат агента на Хак-контесте (две реальные точки, без промежуточных)
-signature = {
-    "before": 54, "after": 98,
-    "before_label": "бейзлайн", "after_label": "наш агент",
-    "caption": "доля верных контр-тестов на офлайн-наборах из CodeContests",
-    "source": "Хак-контест ФКН × Авито, ноябрь 2026",
-}
-
 experience = [
     {
         "role": "ML-инженер, данные и признаки",
@@ -127,7 +119,8 @@ experience = [
 
 team = {
     "name": "Crows from HSE",
-    "full": "студенческая команда МИЭМ НИУ ВШЭ",
+    "role": "Founder & Team Lead",
+    "full": "МИЭМ НИУ ВШЭ",
     "url": ("https://github.com/Crows-from-HSE", "github.com/Crows-from-HSE"),
 }
 
@@ -135,7 +128,7 @@ featured = {
     "title": "Хак-контест ФКН × Авито",
     "result": "2 место",
     "meta": "Команда Crows from HSE, 27–29 ноября 2026",
-    "role_line": "Продакт-менеджер и основной разработчик агента (88 из 96 коммитов).",
+    "role_line": "Лид команды и основной разработчик агента (88 из 96 коммитов).",
     "links": [
         ("https://github.com/Crows-from-HSE/hackcontest-agent", "Код агента"),
         ("https://cs.hse.ru/olymp/hackcontest/", "Страница контеста"),
