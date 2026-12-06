@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Артемий Корнилов — портфолио</title>
+<meta name="description" content="Все проекты Артемия Корнилова: ML, LLM-агенты, бэкенд и первые шаги в безопасности.">
+<meta property="og:title" content="Артемий Корнилов — портфолио">
+<meta property="og:image" content="https://artem-kornilov-pro.github.io/portfolio/assets/photo.jpg">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<style>
+/* VOICE: спокойный, деловой, от первого лица, без рекламы.
+   IDEA: реестр проектов — как журнал коммитов: даты, роль, что сделано, ссылка.
+   PICTURE: портрет в шапке и фото с хакатонов.
+   COLOUR and TYPE: белый / ночной чернильный, кобальт #2B44FF, жёлтый маркер только на итогах; Unbounded + Onest.
+   LAYOUT: шапка с портретом, дальше разделы одной колонкой до 1240px. */
+@font-face{font-family:Onest;src:url(assets/fonts/Onest-400.ttf);font-weight:400;font-display:swap}
+@font-face{font-family:Onest;src:url(assets/fonts/Onest-600.ttf);font-weight:600;font-display:swap}
+@font-face{font-family:Onest;src:url(assets/fonts/Onest-700.ttf);font-weight:700;font-display:swap}
+@font-face{font-family:Unbounded;src:url(assets/fonts/Unbounded-500.ttf);font-weight:500;font-display:swap}
+@font-face{font-family:Unbounded;src:url(assets/fonts/Unbounded-700.ttf);font-weight:700;font-display:swap}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#12112a);--ink:light-dark(#1c1b33,#ecebff);--ink2:light-dark(#57567a,#a9a7cf);--co:light-dark(#2b44ff,#8c9bff);--lil:light-dark(#eeedff,#201f42);--line:light-dark(#dcdaf0,#34325c);--mk:#ffe45c;--d:Unbounded,"Arial Black",sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Onest,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,dl,dd,figure{margin:0}ul{padding:0;list-style:none}img{display:block;max-width:100%}
+a{color:var(--co);text-underline-offset:.18em;text-decoration-thickness:1px}a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--co);outline-offset:3px;border-radius:4px}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+.h2{font:500 clamp(28px,3.4vw,40px)/1.08 var(--d);letter-spacing:-.015em;text-wrap:balance}
+.sub{color:var(--ink2);margin-top:10px;max-width:44em}
+.tag{display:inline-block;background:var(--mk);color:#1c1b33;font:700 14px/1.5 Onest,sans-serif;letter-spacing:0;padding:2px 10px;border-radius:999px;white-space:nowrap}
+.tag--soft{background:var(--lil);color:var(--co)}
+html{scroll-padding-top:72px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{padding-bottom:clamp(28px,4vw,48px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(200px,300px);gap:clamp(24px,5vw,64px);align-items:end}
+.name{font:700 clamp(46px,7.6vw,96px)/.92 var(--d);letter-spacing:-.03em}
+.name span{display:block}
+.role{color:var(--co);font-weight:600;font-size:clamp(18px,2vw,21px);margin-top:20px}
+.intro{margin-top:12px;max-width:36em;font-size:18px}
+.contacts{display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:20px;font-weight:600}
+.alt{margin-top:14px;color:var(--ink2);font-size:15px}
+.ph{aspect-ratio:4/5;border-radius:110px 18px 18px 18px;overflow:hidden;background:var(--lil)}
+.ph img{width:100%;height:100%;object-fit:cover}
+@media(max-width:700px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.ph{order:-1;width:min(220px,60vw);border-radius:70px 14px 14px 14px}}
+</style>
+<header class="band hero">
+  <div class="wrap">
+    <div>
+      <h1 class="name"><span>Артемий</span> <span>Корнилов</span></h1>
+      <p class="role">Python- и ML-разработчик, студент МИЭМ НИУ ВШЭ</p>
+      <p class="intro">Делаю сервисы целиком: от данных и бэкенда до LLM-агентов и интерфейса. Founder &amp; Team Lead студенческой команды Crows from HSE. Здесь собраны все мои проекты — большие, учебные и самые первые.</p>
+      <ul class="contacts">
+        <li><a href="https://t.me/ArtemigKot">Telegram: @ArtemigKot</a></li>
+        <li><a href="mailto:arkornil0v@yandex.ru">arkornil0v@yandex.ru</a></li>
+        <li><a href="https://github.com/Artem-Kornilov-pro">github.com/Artem-Kornilov-pro</a></li>
+      </ul>
+      <p class="alt">Короткое резюме на две страницы: <a href="https://artem-kornilov-pro.github.io/">artem-kornilov-pro.github.io</a></p>
+    </div>
+    <div class="ph"><img src="assets/photo.jpg" width="640" height="800" alt="Артемий Корнилов"></div>
+  </div>
+</header>
+
+<style>
+.nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.nav ul{display:flex;gap:4px 22px;overflow-x:auto;padding:12px max(5vw,16px,calc((100% - 1240px) / 2));font-weight:600;white-space:nowrap}
+.nav a{color:var(--ink);text-decoration:none}.nav a:hover{color:var(--co)}
+@media(max-width:900px){.nav{position:static}}
+</style>
+<nav class="nav" aria-label="Разделы"><ul>
+  <li><a href="#security">Безопасность</a></li><li><a href="#projects">Проекты</a></li><li><a href="#hackathons">Хакатоны</a></li><li><a href="#work">Опыт</a></li><li><a href="#small">Небольшие проекты</a></li><li><a href="#skills">Навыки</a></li>
+</ul></nav>
+
+<style>
+.sec-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);margin-top:32px;align-items:start}
+.feat{background:var(--lil);border-radius:22px;padding:clamp(20px,3vw,32px)}
+.feat h3{font:700 clamp(21px,2.2vw,26px)/1.2 var(--d);letter-spacing:-.015em}
+.meta{color:var(--ink2);font-size:15px;margin-top:6px}
+.feat p+p{margin-top:10px}.feat .lead{margin-top:14px}
+table{width:100%;border-collapse:collapse;margin-top:16px;font-size:15px}
+th,td{text-align:left;padding:9px 10px 9px 0;border-top:1px solid var(--line);vertical-align:top}
+thead th{border-top:0;color:var(--ink2);font-weight:600;font-size:14px}
+td.n{white-space:nowrap;font-weight:700}
+mark{background:var(--mk);color:#1c1b33;font-weight:600;padding:0 .15em;border-radius:3px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.links{display:flex;flex-wrap:wrap;gap:6px 20px;margin-top:16px;font-weight:600}
+.list li{padding:14px 0;border-top:1px solid var(--line)}.list li:first-child{border-top:0;padding-top:0}
+.list b{display:block}
+.list p{color:var(--ink2);font-size:15.5px;margin-top:2px}
+@media(max-width:860px){.sec-grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="security" aria-labelledby="sec-h">
+  <div class="wrap">
+    <h2 class="h2" id="sec-h">Безопасность</h2>
+    <p class="sub">В информационной безопасности я начинающий, коммерческого опыта в ней нет. Но одна работа целиком про защиту, а в других проектах я уже решал задачи, где важны доверие и сохранность данных.</p>
+    <div class="sec-grid">
+      <article class="feat">
+        <h3>Обман биометрии: оживлённые фото против детекторов дипфейков</h3>
+        <p class="meta">Тестовое задание мастерской Ozon Tech и МИЭМ, проект «Поиск и проверка механизмов обмана биометрической авторизации по паспорту и лицу». Декабрь 2026, один исполнитель.</p>
+        <p class="lead">Из 50 портретов сделал 100 «оживших» видео двумя методами face reenactment — TPSMM (движения по видео) и SadTalker (движения по звуку) — и проверил, распознают ли их как подделку два готовых детектора, AltFreezing и GenConViT.</p>
+        <table>
+          <thead><tr><th>Генератор</th><th>AltFreezing, штатный порог</th><th>GenConViT</th></tr></thead>
+          <tbody>
+            <tr><td>TPSMM</td><td class="n">50 из 50</td><td class="n">3 из 50</td></tr>
+            <tr><td>SadTalker</td><td class="n">43 из 50</td><td class="n">4 из 50</td></tr>
+          </tbody>
+        </table>
+        <p style="margin-top:14px">Вывод: GenConViT пропускает больше 90% подделок. AltFreezing ловит почти всё, но при том же пороге называет подделкой и настоящее видео, а при пороге 0,5 находит лишь 18% и 6%. <mark>Ни один детектор в штатной настройке не защищает от оживления одной фотографии.</mark></p>
+        <p>Всё воспроизводится скриптами: зафиксированные коммиты чужих моделей, патчи для запуска без CUDA, отдельные окружения, отчёт с разбором конкретных роликов.</p>
+        <div class="links"><a href="https://github.com/Artem-Kornilov-pro/face-reenactment">Код и отчёт</a><a href="https://git.miem.hse.ru/blank3724743/face-reenactment">Репозиторий МИЭМ</a></div>
+      </article>
+      <div>
+        <h3 style="font:600 19px/1.3 Onest,sans-serif;margin-bottom:14px">Что ещё связано с безопасностью</h3>
+        <ul class="list">
+          <li><b>Подписи и целостность переписки</b><p>В <a href="#p-messenger">децентрализованном мессенджере</a> каждое сообщение подписано Ed25519, записи связаны хешами, а дерево Меркла позволяет проверить, что ничего не удалили и не подменили.</p></li>
+          <li><b>Изоляция клиентов и антифрод</b><p>В <a href="#p-botsight">Botsight</a> чужой проект недоступен, а SQL, который пишет LLM, выполняется под пользователем ClickHouse с доступом только к одному проекту. Токен бота не покидает сервер владельца. Отдельный модуль оценивает долю ботоферм по источникам трафика.</p></li>
+          <li><b>LLM-агент не трогает деньги</b><p>В <a href="#p-kassir">kassir-agent</a> суммы считает каталог продавца, а платёж и возврат проходят только после нажатия «Подтвердить». Гость видит только свои операции.</p></li>
+          <li><b>Поиск входов, ломающих программу</b><p><a href="#p-hack">Агент для Хак-контеста</a> ищет тест, на котором чужое решение ошибается, падает или зависает. По сути это целенаправленный поиск ошибок, близкий к фаззингу.</p></li>
+          <li><b>Проверка памяти в C++</b><p>В <a href="#p-vk">тестовом задании VK</a> форматтер на C++ собирается с AddressSanitizer и UBSan и проходит property-тест на 20 000 случайных входов.</p></li>
+          <li><b>Ограничения доступа в сервисах</b><p>Файловые инструменты в <a href="#p-mcp">mcp-ai-assistant</a> не выходят за рабочую папку. В <a href="#p-scrapyard">Scrapyard</a> — ключи API и лимиты запросов.</p></li>
+          <li><b>Низкий уровень</b><p><a href="#small">Сапёр на чистом x64-ассемблере</a> с WinAPI: понимаю, как программа выглядит без библиотек и рантайма.</p></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.projects{display:grid;margin-top:28px}
+.pj{display:grid;grid-template-columns:200px minmax(0,1fr);gap:clamp(16px,3vw,40px);padding:28px 0;border-top:1px solid var(--line)}
+.pj:first-child{border-top:0;padding-top:0}
+.pj-side{font-size:14.5px;color:var(--ink2);display:grid;align-content:start;gap:4px}
+.pj-side .when{font-weight:600;color:var(--ink)}
+.pj h3{font:700 clamp(20px,2vw,24px)/1.2 var(--d);letter-spacing:-.01em;display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center}
+.pj .what{margin-top:8px;max-width:46em}
+.pj ul.did{margin-top:10px;display:grid;gap:6px;max-width:46em}
+.did li{position:relative;padding-left:20px}
+.did li::before{content:"";position:absolute;left:0;top:.62em;width:7px;height:7px;background:var(--co);border-radius:1px}
+.pj .stack{margin-top:10px;font-size:14.5px;color:var(--ink2)}
+@media(max-width:760px){.pj{grid-template-columns:minmax(0,1fr);gap:8px}.pj-side{display:flex;flex-wrap:wrap;gap:4px 14px}}
+</style>
+<section class="band" id="projects" aria-labelledby="pj-h" style="border-top:1px solid var(--line)">
+  <div class="wrap">
+    <h2 class="h2" id="pj-h">Проекты</h2>
+    <p class="sub">Самые законченные работы: с документацией, тестами и понятным результатом. Сначала свежие.</p>
+    <div class="projects" id="pjlist"></div>
+  </div>
+</section>
+
+<style>
+.hk{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);margin-top:28px}
+.hk figure img{border-radius:18px;width:100%;aspect-ratio:3/2;object-fit:cover}
+.hk figcaption{font-size:14px;color:var(--ink2);margin-top:8px}
+.hk-list{margin-top:28px;display:grid;gap:0}
+.hk-list li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;padding:14px 0;border-top:1px solid var(--line)}
+.hk-list li:first-child{border-top:0}
+.hk-list b{font-weight:700}.hk-list .tag--soft{background:var(--bg)}.hk-list p{grid-column:1/-1;color:var(--ink2);font-size:15.5px}
+@media(max-width:700px){.hk{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="hackathons" aria-labelledby="hk-h" style="background:var(--lil)">
+  <div class="wrap">
+    <h2 class="h2" id="hk-h">Хакатоны</h2>
+    <p class="sub">Founder &amp; Team Lead студенческой команды <a href="https://github.com/Crows-from-HSE">Crows from HSE</a>.</p>
+    <ul class="hk-list">
+      <li><b><a href="#p-hack">Хак-контест ФКН × Авито</a></b><span class="tag">2 место</span><p>Ноябрь 2026. LLM-агент ищет контр-тесты к неверным решениям: 50/50 на онлайн-этапе, 25/25 в финале.</p></li>
+      <li><b><a href="#p-greencity">Лидеры цифровой трансформации — GreenCity</a></b><span class="tag tag--soft">финалисты</span><p>Сентябрь — октябрь 2026. Автоматическое проектирование озеленения по DXF-плану города.</p></li>
+      <li><b><a href="#p-kassir">YooKassa MCP Hackathon — kassir-agent</a></b><span class="tag tag--soft">трек «Интегратор»</span><p>Декабрь 2026. ИИ-консьерж для продавцов на ЮKassa с оплатой только по подтверждению.</p></li>
+      <li><b><a href="#p-screen">Сбер × НИУ ВШЭ «Создаём эмоции» — Screen Saver</a></b><span class="tag tag--soft">участники</span><p>Октябрь 2026. Праздничный слой и дудлы поверх главного экрана СберKids.</p></li>
+    </ul>
+    <div class="hk">
+      <figure><img src="assets/hackathon.jpg" width="1200" height="800" loading="lazy" alt="Команда на награждении Хак-контеста ФКН × Авито"><figcaption>Награждение Хак-контеста ФКН × Авито, 2 место. Я четвёртый слева.</figcaption></figure>
+      <figure><img src="assets/lct.jpg" width="1280" height="888" loading="lazy" alt="Артемий с напарником на «Лидерах цифровой трансформации»"><figcaption>С напарником по команде на «Лидерах цифровой трансформации 2026».</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<style>
+.jobs{margin-top:28px;display:grid}
+.job{display:grid;grid-template-columns:200px minmax(0,1fr);gap:clamp(16px,3vw,40px);padding:22px 0;border-top:1px solid var(--line)}
+.job:first-child{border-top:0;padding-top:0}
+.job .when{font-weight:600;font-size:15px}.job .org{color:var(--ink2)}
+.job h3{font-weight:700;font-size:19px}
+.job p.t{margin-top:6px;max-width:46em}
+@media(max-width:760px){.job{grid-template-columns:minmax(0,1fr);gap:6px}}
+</style>
+<section class="band" id="work" aria-labelledby="w-h">
+  <div class="wrap">
+    <h2 class="h2" id="w-h">Опыт</h2>
+    <div class="jobs">
+      <article class="job"><div><p class="when">Ноябрь 2026 — сейчас</p><p><a href="https://cabinet.miem.hse.ru/project/2808/0/passport">Паспорт проекта</a></p></div><div><h3>ML-инженер, данные и признаки</h3><p class="org">Лаборатория МИЭМ НИУ ВШЭ × Т2</p><p class="t">Прогноз перегрузки секторов сотовой сети. Пайплайн данных на Polars, признаки без утечки будущего, расчётное ядро на FastAPI, Celery и Redis. Детали под NDA.</p></div></article>
+      <article class="job"><div><p class="when">Октябрь — ноябрь 2026</p><p><a href="https://mastersam.org">mastersam.org</a></p></div><div><h3>Автор курса «Машинное обучение для школьников»</h3><p class="org">Мастерсам, школа программирования</p><p class="t">32 урока и 4 хакатона: pandas, регрессия, kNN, деревья, CatBoost, кросс-валидация, кластеризация, PCA, основы PyTorch.</p></div></article>
+      <article class="job"><div><p class="when">Июнь — ноябрь 2025</p><p><a href="https://smart-kpi.ru">smart-kpi.ru</a></p></div><div><h3>Python Developer</h3><p class="org">Метрики Эффективности, Москва</p><p class="t">С нуля сделал RAG-ассистента для платформы бизнес-бенчмаркинга на Qdrant и LLM. Его встроили в интерфейс, и нагрузка на поддержку снизилась.</p></div></article>
+      <article class="job"><div><p class="when">Март 2024 — сейчас</p><p><a href="https://cmit.ru/kursk">cmit.ru/kursk</a></p></div><div><h3>Python-разработчик и преподаватель Python</h3><p class="org">Фриланс и Школа Цифровых Технологий</p><p class="t">Сервисы на FastAPI, Telegram-боты, PostgreSQL, Redis, Docker. Курсы Python для школьников, мастер-класс <a href="#p-pixel">«Пиксель-арт из фото»</a>.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<style>
+.small{margin-top:24px;font-size:15.5px}
+.small td:first-child{font-weight:600;white-space:nowrap}
+.small td.y{color:var(--ink2);white-space:nowrap;text-align:right;padding-right:0}
+.small td.s{color:var(--ink2);font-size:14px}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-top:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:6.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6em;margin-inline-start:-6.5em;color:var(--ink2);font-weight:400}.stack td:empty{display:none}.small td.y{text-align:start}}
+</style>
+<section class="band" id="small" aria-labelledby="s-h" style="border-top:1px solid var(--line)">
+  <div class="wrap">
+    <h2 class="h2" id="s-h">Небольшие и учебные проекты</h2>
+    <p class="sub">С них я начинал. Они проще, но по ним видно, как рос уровень.</p>
+    <table class="small stack"><thead><tr><th>Проект</th><th>Что это</th><th>Стек</th><th style="text-align:right">Год</th></tr></thead><tbody id="smalllist"></tbody></table>
+  </div>
+</section>
+
+<style>
+.sk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px clamp(20px,3vw,40px);margin-top:24px}
+.sk dt{font-weight:700}.sk dd{color:var(--ink2);margin-top:4px}
+.edu{margin-top:36px;padding-top:24px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:8px 40px}
+.edu b{display:block}
+.foot{border-top:1px solid var(--line);color:var(--ink2);font-size:15px}
+.foot .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+@media(max-width:760px){.sk{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="skills" aria-labelledby="sk-h" style="background:var(--lil)">
+  <div class="wrap">
+    <h2 class="h2" id="sk-h">Навыки и образование</h2>
+    <dl class="sk">
+      <div><dt>Языки и бэкенд</dt><dd>Python, Go, SQL, C, C++ (основы), x64-ассемблер (учебно). FastAPI, Celery, Redis, Kafka, PostgreSQL, ClickHouse, MongoDB, Docker, CI/CD, pytest.</dd></div>
+      <div><dt>ML и LLM</dt><dd>pandas, NumPy, Polars, scikit-learn, CatBoost, PyTorch. RAG, эмбеддинги, Qdrant, FAISS, LLM-агенты, MCP, LangGraph, QLoRA.</dd></div>
+      <div><dt>Безопасность</dt><dd>Подписи Ed25519, хеш-цепочки и деревья Меркла, изоляция данных клиентов, санитайзеры памяти, проверка детекторов дипфейков. Учусь дальше.</dd></div>
+    </dl>
+    <div class="edu">
+      <div><b>НИУ ВШЭ, МИЭМ им. А. Н. Тихонова</b>Бакалавриат «Цифровые технологии и телекоммуникации», 1 курс, 2026 — сейчас</div>
+      <div><b>Языки</b>Русский — родной, английский — B1</div>
+    </div>
+  </div>
+</section>
+
+<footer class="band foot"><div class="wrap"><span>Артемий Корнилов, 2026</span><span><a href="https://t.me/ArtemigKot">Telegram</a> · <a href="mailto:arkornil0v@yandex.ru">arkornil0v@yandex.ru</a> · <a href="https://github.com/Artem-Kornilov-pro">GitHub</a></span></div></footer>
+
+<script>
+{
+const G='https://github.com/Artem-Kornilov-pro/', O='https://github.com/Crows-from-HSE/';
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+// крупные проекты: id, название, роль, что это, что сделано, стек, ссылки, метка
+const P=[
+ {id:'kassir',t:'kassir-agent',a:'2026-12-02',b:'2026-12-05',sec:1,when:'Декабрь 2026',role:'Команда Crows from HSE, 10 из 12 коммитов мои',tag:'YooKassa MCP Hackathon',
+  what:'ИИ-консьерж для продавцов на ЮKassa. Гость пишет в чат на сайте отеля или ресторана, агент подбирает услуги по каталогу, показывает карточку с суммой и после подтверждения отправляет ссылку на оплату и чек.',
+  did:['Заказ с оплатой и чеком, отмена и возврат, оплата вскладчину, абонемент с сохранённой картой — всё через MCP-инструменты ЮKassa.','Модель только понимает запрос и выбирает инструмент; суммы, состав чека и сам платёж — в коде бэкенда.','Новый продавец подключается конфигом и строкой на сайте, без разработки.'],
+  stack:'TypeScript, LLM (OpenAI-совместимый API), MCP ЮKassa, Docker',link:[[O+'kassir-agent','Код']]},
+ {id:'hack',t:'hackcontest-agent',a:'2026-11-22',b:'2026-11-29',sec:1,when:'Ноябрь 2026',role:'Лид команды, 123 из 134 коммитов мои',tag:'2 место',hot:1,
+  what:'LLM-агент для Хак-контеста ФКН × Авито. По условию задачи и неверному решению он находит контр-тест — вход, на котором решение ошибается, падает или не укладывается во время.',
+  did:['Модель не угадывает тест, а пишет инструменты — валидатор, генератор и проверщик; перебор ищет тест, реальный запуск подтверждает.','Ложных заявок стало 0 вместо 51; доля верных тестов выросла с 54% у бейзлайна до 98%.','Онлайн-этап 50 из 50, финал 25 из 25; после финала 116 из 116 на новых задачах.'],
+  stack:'Python, LLM, C++/Java-раннеры, pytest',link:[[O+'hackcontest-agent','Код'],['https://cs.hse.ru/olymp/hackcontest/','Страница контеста']]},
+ {id:'botsight',t:'Botsight',a:'2026-10-13',b:'2026-11-17',sec:1,when:'Октябрь — ноябрь 2026',role:'Проект курса по Go, 22 коммита',
+  what:'Сервис аналитики для Telegram-ботов: владелец добавляет две строки в код бота и видит дашборд — воронки, источники, удержание, живую ленту событий.',
+  did:['Конвейер событий: SDK → collector на Go → Kafka → ClickHouse, гарантии доставки и хаос-тесты.','AI-модуль: темы сообщений через эмбеддинги и HDBSCAN, вопросы текстом превращаются в проверенный SQL, объяснение аномалий.','Изоляция клиентов, оценка доли ботоферм по источникам, интеграционные тесты на testcontainers.'],
+  stack:'Go, Python, Kafka, ClickHouse, PostgreSQL, Redis, Qdrant, React',link:[[G+'Botsight','Код']]},
+ {id:'pixel',t:'PixelArt',a:'2026-10-19',b:'2026-11-08',when:'Октябрь — ноябрь 2026',role:'Автор',
+  what:'Мастер-класс по Python для детей 11–17 лет: как устроены картинки, и как из своего фото сделать пиксель-арт и раскраску по номерам.',
+  did:['Библиотека pixelkid, опубликована на PyPI.','Приложение-раскраска на PyQt6, презентации и конспект для преподавателя.'],
+  stack:'Python, Pillow, PyQt6',link:[[G+'PixelArt','Код'],['https://pypi.org/project/pixelkid/','pixelkid на PyPI']]},
+ {id:'vk',t:'Тестовое задание VK Tech',a:'2026-10-24',b:'2026-10-24',sec:1,when:'Октябрь 2026',role:'Один исполнитель',
+  what:'Задание на стажировку «Платформа для ИИ-агентов в корпоративном мессенджере VK WorkSpace» из трёх частей.',
+  did:['Форматтер сообщений на C++17: подмножество Markdown → текст и диапазоны стилей; сборка с санитайзерами, property-тест на 20 000 входов.','Служба на Go: сводка по открытым issue репозиториев GitHub, Docker-образ.','API-тесты этой службы на pytest по принципу чёрного ящика.'],
+  stack:'C++17, CMake, Go, Python, pytest, Docker',link:[[G+'vk-workspace-backend-assignment','Код']]},
+ {id:'screen',t:'Screen Saver',a:'2026-10-17',b:'2026-10-18',when:'Октябрь 2026',role:'Команда Crows from HSE',tag:'Сбер × НИУ ВШЭ',
+  what:'Праздничный слой поверх главного экрана детского банковского приложения СберKids: снег, листопад, дудлы со стикера дня, реакция на «красивую» сумму на балансе.',
+  did:['Слой ничего не блокирует: кнопки приложения нажимаются сквозь эффект.','Контент обновляется конфигами с CDN, без выпуска приложения.'],
+  stack:'JavaScript, SVG, без зависимостей',link:[[O+'Screen_saver','Код']]},
+ {id:'greencity',t:'GreenCity',a:'2026-09-08',b:'2026-10-20',when:'Сентябрь — октябрь 2026',role:'Команда Crows from HSE, 112 из 152 коммитов мои',tag:'финалисты ЛЦТ',
+  what:'Сервис, который сам проектирует озеленение участка по DXF-плану города: учитывает подземные коммуникации, охранные зоны и нормативные отступы.',
+  did:['Алгоритм расстановки посадок по нормам, объяснение каждого решения в JSON, CSV и Excel, экспорт обратно в DXF.','3D-просмотр участка, ИИ-ассистент, корпус из 34 эталонных проектов, нагрузочный прогон на Locust.'],
+  stack:'Python, FastAPI, ezdxf, React, Three.js, Grafana',link:[[O+'GreenCity','Код']]},
+ {id:'mcp',t:'mcp-ai-assistant',a:'2026-06-11',b:'2026-09-05',sec:1,when:'Июнь — сентябрь 2026',role:'Один автор, 17 звёзд на GitHub',
+  what:'Набор из 134 MCP-инструментов в одном Docker-образе: файлы, GitHub, Google Sheets, погода, QR-коды, валюты. Подключается к любому MCP-клиенту.',
+  did:['24 тематических сервера за одним шлюзом, включаются переменной окружения.','Файловые инструменты не выходят за рабочую папку, тесты в CI.'],
+  stack:'Python, MCP, Docker, GitHub Actions',link:[[G+'mcp-ai-assistant','Код']]},
+ {id:'formatly',t:'Formatly',a:'2026-07-18',b:'2026-07-30',when:'Июль 2026',role:'Один автор',
+  what:'Линтер оформления Word-документов: проверяет и исправляет курсовые и отчёты по ГОСТ.',
+  did:['LLM размечает структуру документа — заголовки, списки, подписи.','Оформление применяется детерминированными правилами, результат проверяет валидатор.'],
+  stack:'Python, FastAPI, Celery, PostgreSQL, React, TypeScript',link:[[G+'Formatly','Код']]},
+ {id:'bias',t:'BiasBuster',a:'2026-06-02',b:'2026-07-08',when:'Июнь — июль 2026',role:'Один автор',
+  what:'Находит в статьях и постах манипулятивные приёмы — 7 видов когнитивных искажений — и переписывает фрагмент без манипуляции.',
+  did:['Отдельный детектор на каждое искажение, граф обработки на LangGraph.','Веб-интерфейс с историей анализов, тесты и линтеры.'],
+  stack:'Python, LangGraph, FastAPI',link:[[G+'BiasBuster','Код']]},
+ {id:'messenger',t:'decentralized-messenger',a:'2026-06-17',b:'2026-07-02',sec:1,when:'Июнь — июль 2026',role:'Один автор, 8 звёзд на GitHub',
+  what:'Мессенджер без центрального сервера и без блокчейна, где любой участник может проверить, что историю не подделали.',
+  did:['Каждое сообщение подписано Ed25519, записи журнала связаны хешами предыдущих.','Дерево Меркла и снимок каждые 100 сообщений: новый участник синхронизируется без всей истории.'],
+  stack:'Go, Ed25519, SHA-256, деревья Меркла',link:[[G+'decentralized-messenger','Код']]},
+ {id:'janus',t:'Janus Platform',a:'2026-06-12',b:'2026-06-30',when:'Июнь 2026',role:'Один автор, 60 коммитов',
+  what:'ML-платформа для юристов: читает договоры, строит граф знаний и учится на правках пользователя.',
+  did:['OCR и LLM-структурирование документов, граф знаний на Neo4j для GraphRAG.','Правки юриста дают точность по типам сущностей, по ним дообучаются промпты извлечения.','Все инструменты доступны через MCP-сервер; десктопный интерфейс на PyQt6.'],
+  stack:'Python, LLM, Neo4j, Tesseract, MCP, PyQt6',link:[[G+'janus-platform','Код']]},
+ {id:'scrapyard',t:'Scrapyard',a:'2026-05-22',b:'2026-07-05',sec:1,when:'Май — июль 2026',role:'Один автор, 95 звёзд на GitHub',hot:1,
+  what:'Сбор данных с сайтов как сервис: задания по расписанию через API, Playwright для сайтов на JavaScript, аналитика результатов.',
+  did:['Соблюдает robots.txt, ограничивает частоту запросов к домену, ротирует прокси.','Ключи API и лимиты запросов, метрики в Grafana, трассировка в Jaeger, E2E-тесты в CI.'],
+  stack:'Python, FastAPI, Celery, Playwright, MongoDB, Redis, React',link:[[G+'Scrapyard','Код']]},
+ {id:'candle',t:'CandleWatch',a:'2026-05-14',b:'2026-07-07',when:'Май — июль 2026',role:'Один автор, 8 звёзд на GitHub',
+  what:'Консольный инструмент для крипторынка: собирает свечи с бирж, считает технические индикаторы и проверяет стратегии на истории.',
+  did:['Асинхронный сбор данных, хранение в PostgreSQL, миграции Alembic.','Бэктест со смоделированными сделками и отчётом.'],
+  stack:'Python, asyncio, PostgreSQL, SQLAlchemy, Docker',link:[[G+'CandleWatch','Код']]}
+];
+// небольшие проекты: название, что, стек, год, дата, репозиторий
+const S=[
+ ['DeepFakeGuard','Прототип: обнаружение дипфейков с федеративным обучением и DP-SGD','PyTorch, Flower','2026','2026-05-26','DeepFakeGuard'],
+ ['minesweeper-asm','«Сапёр» на чистом x64-ассемблере MASM, только WinAPI и GDI','Assembly x64','2026','2026-05-05','minesweeper-asm'],
+ ['api_for_hakaton','Учебный API с данными для хакатона в Школе Цифровых Технологий','FastAPI','2026','2026-03-09','api_for_hakaton'],
+ ['cats_api','Генератор котиков по API в Docker','FastAPI, Docker','2026','2026-03-01','cats_api'],
+ ['messenger-api','Мессенджер на FastAPI: регистрация, токены, чаты','FastAPI, PostgreSQL, Redis','2025','2025-11-08','messenger-api'],
+ ['mvp_my_pricing_plan','«Мой тариф»: проверка тарифов ЖКХ по адресу дома','React, TypeScript','2025','2025-07-16','mvp_my_pricing_plan'],
+ ['Weather-forecast','Прогноз погоды','React','2025','2025-06-03','Weather-forecast'],
+ ['Qt6_Note_Maneger','Менеджер заметок для компьютера, светлая и тёмная темы','PyQt6, SQLAlchemy','2025','2025-05-14','Qt6_Note_Maneger'],
+ ['TG_BOT_OCR','Telegram-бот распознаёт текст на фото через Yandex Cloud','Python, Yandex OCR','2025','2025-01-08','TG_BOT_OCR'],
+ ['Finance','API для учёта личных финансов с авторизацией по JWT','FastAPI, PostgreSQL, Redis','2025','2025-04-02','Finance'],
+ ['Secretary','Telegram-бот для задач с ИИ-помощником на Gemini','Python, Gemini','2025','2025-03-23','Secretary'],
+ ['Fight-club','Шуточный API с цитатами из фильма','FastAPI','2025','2025-03-19','Fight-club'],
+ ['Fruits','Бот «Какой ты фрукт?» на Gemini','Python, Gemini, SQLite','2025','2025-03-19','Fruits'],
+ ['ML_lama-3-8B','Дообучение LLaMA 3 8B на вопросах и ответах, QLoRA','PyTorch, Hugging Face','2025','2025-02-22','ML_lama-3-8B'],
+ ['tg_bots','Пять простых Telegram-ботов: калькулятор, погода, шутки и другие','Python, telebot','2025','2025-01-11','tg_bots'],
+ ['Joker','Telegram-бот со случайными шутками','Go','2025','2025-02-02','Joker'],
+ ['to_do_list','Самый первый проект — список дел','Python, HTML','2024','2024-11-21','to_do_list']
+];
+// проекты
+document.getElementById('pjlist').innerHTML=P.filter(p=>!p.hide).map(p=>`<article class="pj" id="p-${p.id}">
+ <div class="pj-side"><span class="when">${esc(p.when)}</span><span>${esc(p.role)}</span></div>
+ <div><h3>${esc(p.t)}${p.tag?` <span class="tag${p.hot?'':' tag--soft'}">${esc(p.tag)}</span>`:''}</h3>
+ <p class="what">${esc(p.what)}</p>
+ <ul class="did">${p.did.map(d=>`<li>${esc(d)}</li>`).join('')}</ul>
+ <p class="stack">${esc(p.stack)}</p>
+ <p class="links">${p.link.map(([u,l])=>`<a href="${esc(u)}">${esc(l)}</a>`).join('')}</p></div></article>`).join('');
+// небольшие
+document.getElementById('smalllist').innerHTML=S.map(s=>`<tr><td data-l="Проект"><a href="${G+esc(s[5])}">${esc(s[0])}</a></td><td data-l="Что это">${esc(s[1])}</td><td class="s" data-l="Стек">${esc(s[2])}</td><td class="y" data-l="Год">${esc(s[3])}</td></tr>`).join('');
+// подписи ячеек для мобильной таблицы
+for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}
+}
+</script>
+</body>
+</html>
