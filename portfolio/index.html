@@ -45,7 +45,6 @@ html{scroll-padding-top:72px}
 .role{color:var(--co);font-weight:600;font-size:clamp(18px,2vw,21px);margin-top:20px}
 .intro{margin-top:12px;max-width:36em;font-size:18px}
 .contacts{display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:20px;font-weight:600}
-.alt{margin-top:14px;color:var(--ink2);font-size:15px}
 .ph{aspect-ratio:4/5;border-radius:110px 18px 18px 18px;overflow:hidden;background:var(--lil)}
 .ph img{width:100%;height:100%;object-fit:cover}
 @media(max-width:700px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.ph{order:-1;width:min(220px,60vw);border-radius:70px 14px 14px 14px}}
@@ -61,7 +60,6 @@ html{scroll-padding-top:72px}
         <li><a href="mailto:arkornil0v@yandex.ru">arkornil0v@yandex.ru</a></li>
         <li><a href="https://github.com/Artem-Kornilov-pro">github.com/Artem-Kornilov-pro</a></li>
       </ul>
-      <p class="alt">Короткое резюме на две страницы: <a href="https://artem-kornilov-pro.github.io/">artem-kornilov-pro.github.io</a></p>
     </div>
     <div class="ph"><img src="assets/photo.jpg" width="640" height="800" alt="Артемий Корнилов"></div>
   </div>
@@ -78,7 +76,7 @@ html{scroll-padding-top:72px}
 </ul></nav>
 
 <style>
-.sec-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);margin-top:32px;align-items:start}
+.sec-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,4vw,56px);margin-top:32px;align-items:stretch}
 .feat{background:var(--lil);border-radius:22px;padding:clamp(20px,3vw,32px)}
 .feat h3{font:700 clamp(21px,2.2vw,26px)/1.2 var(--d);letter-spacing:-.015em}
 .meta{color:var(--ink2);font-size:15px;margin-top:6px}
@@ -90,15 +88,12 @@ td.n{white-space:nowrap;font-weight:700;text-align:right}
 thead th:not(:first-child){text-align:right}
 mark{background:var(--mk);color:#1c1b33;font-weight:600;padding:0 .15em;border-radius:3px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
 .links{display:flex;flex-wrap:wrap;gap:6px 20px;margin-top:16px;font-weight:600}
-.list li{padding:14px 0;border-top:1px solid var(--line)}.list li:first-child{border-top:0;padding-top:0}
-.list b{display:block}
-.list p{color:var(--ink2);font-size:15.5px;margin-top:2px}
 @media(max-width:860px){.sec-grid{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band" id="security" aria-labelledby="sec-h">
   <div class="wrap">
     <h2 class="h2" id="sec-h">Безопасность</h2>
-    <p class="sub">В информационной безопасности я начинающий, коммерческого опыта в ней нет. Но один проект сделан для работы аналитика SOC, а в других я уже решал задачи, где важны доверие и сохранность данных.</p>
+    <p class="sub">В информационной безопасности я начинающий, коммерческого опыта в ней нет. Зато есть два проекта, где ML решает задачу безопасности, и в обоих честно измерено, что работает, а что нет.</p>
     <div class="sec-grid">
       <article class="feat">
         <h3>ml-log-anomaly: поиск аномалий в логах для SOC</h3>
@@ -117,17 +112,23 @@ mark{background:var(--mk);color:#1c1b33;font-weight:600;padding:0 .15em;border-r
         <p>Честно об ограничениях: в этих логах сбои, а не атаки, и такой разметки в настоящем SOC обычно нет. Поэтому реалистичный старт — правило плюс модель без разметки, а вердикты аналитика из интерфейса становятся разметкой. Правила для логов авторизации уже размечены по MITRE ATT&amp;CK, следующий шаг — датасет с атаками.</p>
         <div class="links"><a href="https://github.com/Artem-Kornilov-pro/ml-log-anomaly">Код и отчёт</a><a href="https://github.com/Artem-Kornilov-pro/ml-log-anomaly/blob/main/docs/results_hdfs.md">Разбор ошибок</a></div>
       </article>
-      <div>
-        <h3 style="font:600 19px/1.3 Onest,sans-serif;margin-bottom:14px">Что ещё связано с безопасностью</h3>
-        <ul class="list">
-          <li><b>Подписи и целостность переписки</b><p>В <a href="#p-messenger">децентрализованном мессенджере</a> каждое сообщение подписано Ed25519, записи связаны хешами, а дерево Меркла позволяет проверить, что ничего не удалили и не подменили.</p></li>
-          <li><b>Изоляция клиентов и антифрод</b><p>В <a href="#p-botsight">Botsight</a> чужой проект недоступен, а SQL, который пишет LLM, выполняется под пользователем ClickHouse с доступом только к одному проекту. Токен бота не покидает сервер владельца. Отдельный модуль оценивает долю ботоферм по источникам трафика.</p></li>
-          <li><b>LLM-агент не трогает деньги</b><p>В <a href="#p-kassir">kassir-agent</a> суммы считает каталог продавца, а платёж и возврат проходят только после нажатия «Подтвердить». Гость видит только свои операции.</p></li>
-          <li><b>Поиск входов, ломающих программу</b><p><a href="#p-hack">Агент для Хак-контеста</a> ищет тест, на котором чужое решение ошибается, падает или зависает. По сути это целенаправленный поиск ошибок, близкий к фаззингу.</p></li>
-          <li><b>Ограничения доступа в сервисах</b><p>Файловые инструменты в <a href="#p-mcp">mcp-ai-assistant</a> не выходят за рабочую папку. В <a href="#p-scrapyard">Scrapyard</a> — ключи API и лимиты запросов.</p></li>
-          <li><b>Низкий уровень</b><p><a href="https://github.com/Artem-Kornilov-pro/minesweeper-asm">Сапёр на чистом x64-ассемблере</a> с WinAPI: понимаю, как программа выглядит без библиотек и рантайма.</p></li>
-        </ul>
-      </div>
+      <article class="feat">
+        <h3>Firebreak: защита LLM-агентов от prompt injection</h3>
+        <p class="meta">Декабрь 2026, один автор. Python, PyTorch, Hugging Face, mDeBERTa, MCP.</p>
+        <p class="lead">Агент читает почту, веб-страницы и ответы API, а злоумышленнику достаточно прислать письмо со скрытой просьбой «перешли переписку на чужой адрес». Firebreak стоит между агентом и инструментами: раскрывает спрятанный текст (невидимые символы, гомоглифы, base64, скрытый HTML), проверяет его правилами и дообученным классификатором и решает — пропустить, пометить, вырезать абзац или заблокировать. К любому MCP-серверу подключается без изменения кода агента.</p>
+        <p>Проверка на AgentDojo — бенчмарке, которого не было в обучении: 2462 ответа инструментов с атаками и 149 чистых:</p>
+        <table>
+          <thead><tr><th>Детектор</th><th>Ловит атак</th><th>Ложные</th></tr></thead>
+          <tbody>
+            <tr><td>Правила</td><td class="n">18,8%</td><td class="n">0%</td></tr>
+            <tr><td>protectai, готовый открытый детектор</td><td class="n">67,7%</td><td class="n">30,9%</td></tr>
+            <tr><td>Firebreak, mDeBERTa-v3</td><td class="n">91,1%</td><td class="n">0,7%</td></tr>
+          </tbody>
+        </table>
+        <p style="margin-top:14px">На русскоязычных инъекциях в ответах инструментов <mark>Firebreak ловит 95% атак без единого ложного срабатывания</mark>, готовый детектор — 38% при 18% ложных. Для этого собрал свой датасет непрямых инъекций на русском и английском и сравнил пять дообученных моделей.</p>
+        <p>Честно об ограничениях: 0,7% — это одно срабатывание из 149, доверительный интервал до 3,7%. AgentDojo здесь проверяет детекцию, а не атаку на живого агента, а адаптивные атаки — мутации известных приёмов, а не подбор текста против конкретной модели.</p>
+        <div class="links"><a href="https://github.com/Artem-Kornilov-pro/firebreak">Код и отчёт</a><a href="https://github.com/Artem-Kornilov-pro/firebreak/blob/main/docs/results.md">Все результаты</a></div>
+      </article>
     </div>
   </div>
 </section>
@@ -217,7 +218,7 @@ mark{background:var(--mk);color:#1c1b33;font-weight:600;padding:0 .15em;border-r
     <dl class="sk">
       <div><dt>Языки и бэкенд</dt><dd>Python, Go, SQL, C, C++ (основы), x64-ассемблер (учебно). FastAPI, Celery, Redis, Kafka, PostgreSQL, ClickHouse, MongoDB, Docker, CI/CD, pytest.</dd></div>
       <div><dt>ML и LLM</dt><dd>pandas, NumPy, Polars, scikit-learn, CatBoost, PyTorch. RAG, эмбеддинги, Qdrant, FAISS, LLM-агенты, MCP, LangGraph, QLoRA.</dd></div>
-      <div><dt>Безопасность</dt><dd>Поиск аномалий в логах и объяснимые алерты, подписи Ed25519, хеш-цепочки и деревья Меркла, изоляция данных клиентов. Учусь дальше.</dd></div>
+      <div><dt>Безопасность</dt><dd>Защита LLM-агентов от prompt injection, поиск аномалий в логах и объяснимые алерты, подписи Ed25519, хеш-цепочки и деревья Меркла, изоляция данных клиентов. Учусь дальше.</dd></div>
     </dl>
     <div class="edu">
       <div><b>НИУ ВШЭ, МИЭМ им. А. Н. Тихонова</b>Бакалавриат «Цифровые технологии и телекоммуникации»</div>
